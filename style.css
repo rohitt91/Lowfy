@@ -1,0 +1,509 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Hepta+Slab:wght@1..900&family=Inder&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Teko:wght@300..700&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Hepta Slab", serif !important;
+}
+
+header{
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  color: white;  
+  background-color: transparent;
+  transition: .5s;   
+}
+header.sticky{
+  background-color: rgb(184, 164, 164);
+}
+
+ .navbar-brand {
+  color: white !important;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  color: #ffffff !important; 
+  font-size: 16px;
+  margin-right: 15px;
+}
+
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.bg {
+  float: left;
+  width: 100%;
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(img/partners-sitting-table-working-cafe-1.jpg);
+  background-size: cover;
+  /* transition: 0.10s;
+  transform: scale(1); */
+}
+/* .bg:hover{
+  transform: scale(1.1);
+} */
+.bg2 {
+  float: left;
+  width: 100%;
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(img/partners-sitting-table-working-cafe-3.jpg);
+  background-size: cover;
+}
+.bg3 {
+  float: left;
+  width: 100%;
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(img/ahmetoz._portrait_of_a_lawyer_rays_of_light_4a137cb9-e047-4ba5-845f-e3b99162c9df.jpg);
+  background-size: cover;
+}
+
+.eco {
+  color: white;
+  font-size: 80px;
+  align-items: center;
+  text-align: center;
+  margin-top: 12%;
+  /* position: absolute;
+  top: 30%;
+  left: 20%;
+  transform: translate(-50% -50%); */
+}
+
+.navbar-nav{
+  margin-left: 150px;
+}
+
+.search{
+  margin-left: 10%;
+  cursor: pointer;
+}
+
+.our {
+  font-size: 100px;
+  font-weight: 400;
+  color: #333;
+}
+.our2 {
+  font-size: 70px;
+  font-weight: 400;
+  color: #333;
+  line-height: 100%;
+  margin-bottom: 5%;
+}
+#counter {
+  color: white;
+  font-weight: 700;
+  transition: 0.5s;
+  -webkit-text-stroke-color: #333;
+  -webkit-text-stroke-width: 1px;
+  font-size: 70px;
+  line-height: 100%;
+}
+.one ul li a {
+  text-decoration: none;
+  color: #333;
+}
+#red {
+  font-size: smaller;
+  float: left;
+}
+.line {
+  float: left;
+  width: 85%;
+  height: 2px;
+  background-color: gray;
+}
+.inline {
+  float: left;
+  width: 70%;
+  height: 2px;
+  background-color: black;
+}
+.inline2 {
+  float: left;
+  width: 55%;
+  height: 2px;
+  background-color: black;
+}
+.inline3 {
+  float: left;
+  width: 63%;
+  height: 2px;
+  background-color: black;
+}
+.img {
+  float: left;
+  width: 100%;
+  height: 500px;
+  background: url(img/New-Project.jpg);
+  background-size: cover;
+}
+.img2 {
+  float: left;
+  width: 100%;
+  height: 500px;
+  background: url(img/New-Project-1-1.jpg);
+  background-size: cover;
+}
+.img3 {
+  float: left;
+  width: 100%;
+  height: 500px;
+  background: url(img/New-Project-2.jpg);
+  background-size: cover;
+}
+.mark {
+  float: left;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+    url(img/one-woman-typing-laptop-office-generated-by-ai-1-1.jpg);
+    background-attachment:fixed ;
+  background-position: center;
+  background-size: cover;
+  margin-top: 10%;
+}
+.texter {
+  width: 100%;
+  color: transparent;
+  font-weight: 600;
+  transition: 0.5s;
+  -webkit-text-stroke-color: white;
+  -webkit-text-stroke-width: 1px;
+  font-size: 95px;
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#any{
+  /* width: 100%; */
+    color: transparent;
+  font-weight: 600;
+  transition: 0.5s;
+  -webkit-text-stroke-color: rgb(248, 247, 247);
+  -webkit-text-stroke-width: 1px;
+  font-size: 55px;
+}
+.icon{
+  display: flex;
+  justify-content: space-between;
+}
+.box{
+  width: 100%;
+  height: 250px;
+  color: white;
+  margin-top: 320px;
+  /* position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); */
+}
+.swiper {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.swiper-slide {
+  background-position: center;
+  background-size: cover;
+  width: 300px;
+  height: 300px;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+}
+
+.work1{
+  float: left;
+  width: 100%;
+  height: 70vh;
+  margin-top: 10%;
+  background: url(img/work1.jpg);
+  background-size: cover;
+  background-position: center;
+  transition: .5s;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.work1 h3{
+  opacity: 0;
+  text-align: center;
+  transition: 0.5s;
+  color: transparent;
+  font-weight: 600;
+  -webkit-text-stroke-color: rgb(248, 247, 247);
+  -webkit-text-stroke-width: 1px;
+  font-size: 55px;
+}
+.work1 h3:hover {
+  width: 100%;
+  height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+  url(img/work1.jpg);
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+}
+.work2{
+  float: left;
+  width: 100%;
+  height: 70vh;
+  margin-top: 10%;
+  background: url(img/work2.jpg);
+  background-size: cover;
+  background-position: center;
+  transition: .5s;
+   cursor: pointer;
+  transition: 0.5s;
+}
+.work2 h3{
+  opacity: 0;
+  text-align: center;
+  transition: 0.5s;
+   font-weight: 500;
+  -webkit-text-stroke-color: rgb(248, 247, 247);
+  -webkit-text-stroke-width: 1px;
+  font-size: 55px;
+}
+.work2 h3:hover {
+  width: 100%;
+  height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+  url(img/work2.jpg);
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+}
+
+.work3{
+  float: left;
+  width: 100%;
+  height: 70vh;
+  margin-top: 10%;
+  background: url(img/work3.jpg);
+  background-size: cover;
+  background-position: center;
+  transition: .5s;
+   cursor: pointer;
+  transition: 0.5s;
+}
+.work3 h3{
+  opacity: 0;
+  text-align: center;
+  transition: 0.5s;
+   font-weight: 500;
+  -webkit-text-stroke-color: rgb(248, 247, 247);
+  -webkit-text-stroke-width: 1px;
+  font-size: 55px;
+}
+.work3 h3:hover {
+  width: 100%;
+  height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+  url(img/work3.jpg);
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+}
+.work4{
+  float: left;
+  width: 100%;
+  height: 70vh;
+  margin-top: 10%;
+  background: url(img/work4.jpg);
+  background-size: cover;
+  background-position: center;
+  transition: .5s;
+   cursor: pointer;
+  transition: 0.5s;
+}
+.work4 h3{
+  opacity: 0;
+  transition: 0.5s;
+  text-align: center;
+   font-weight: 500;
+  -webkit-text-stroke-color: rgb(248, 247, 247);
+  -webkit-text-stroke-width: 1px;
+  font-size: 55px;
+}
+.work4 h3:hover {
+  width: 100%;
+  height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+  url(img/work4.jpg);
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+}
+.work5{
+  float: left;
+  width: 100%;
+  height: 70vh;
+  margin-top: 10%;
+  background: url(img/work5.jpg);
+  background-size: cover;
+  background-position: center;
+  transition: .5s;
+   cursor: pointer;
+  transition: 0.5s;
+}
+.work5 h3{
+  opacity: 0;
+  transition: 0.5s;
+  text-align: center;
+   font-weight: 500;
+   
+  -webkit-text-stroke-color: rgb(248, 247, 247);
+  -webkit-text-stroke-width: 1px;
+  font-size: 55px;
+}
+.work5 h3:hover {
+  width: 100%;
+  height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)),
+  url(img/work5.jpg);
+  background-size: cover;
+  background-position: center;
+  opacity: 1;
+}
+.card{
+  display: flex;
+}
+.card-image{
+  overflow: hidden;
+  width: 350px;
+  height: 200px;
+  border-radius: 3px;
+  margin-top: 5%;
+}
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease; 
+  transform-origin: center center; 
+}
+.card-image img:hover{
+  transform: scale(1.1);
+}
+.boxer{
+  width: 350px;
+  height: 250px;
+
+}
+.boxer img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.sky{
+  width: 280px;
+  height: 360px;
+  overflow: hidden;
+  margin-top: 50px;
+}
+.sky img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin:center center;
+  transition: 0.5s ease;
+}
+.sky img:hover{
+  transform: scale(1.1);
+}
+
+ .media-icon {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .media-icon li {
+      display: inline-block;
+    }
+
+    .media-icon li a {
+      display: inline-block;
+      text-decoration: none;
+      color: #7a7a7a;
+      font-size: 18px;
+      width: 35px;
+      height: 35px;
+      line-height: 35px;
+      border-radius: 50%;
+      text-align: center;
+      transition: all 0.3s ease;
+      background: #f2f2f2;
+ }
+
+.media-icon li a:hover {
+  background: #2b2b2b;
+    color: #fff;
+}
+.pro{
+  width: 100%;
+  height: 400px;
+  background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.6)), url(img/pexels-ekaterina-bolovtsova-6077447-1.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+.akshr a{
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+}
+.akshr a:hover{
+  color: rgb(79, 79, 187);
+}
+
+
+@media(max-width:992px){
+  .eco,.one{
+    font-size: 65px;
+    margin-top: 25%;
+  }
+  
+}
+@media(max-width:768px){
+  .eco,.our{
+    font-size: 50px;
+    margin-top: 30%;
+  }
+}
+@media(max-width:576px){
+  .eco,.our{
+    font-size: 35px;
+    margin-top: 50%;
+  }
+}
